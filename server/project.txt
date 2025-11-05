@@ -1,0 +1,5 @@
+PORT=3001
+WEATHER_API_BASE=https://api.openweathermap.org/data/2.5/weather
+WEATHER_API_KEY=3f927b8dfba99ab5cded144b72681738
+CURRENCY_API_BASE=https://api.exchangerate.host/latest
+DEFAULT_CITY=Chennai

@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-gradient-to-br from-blue-50 via-white to-blue-100 text-gray-800;
+  font-family: "Poppins", sans-serif;
+}
+@keyframes fadeZoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeZoomIn {
+  animation: fadeZoomIn 0.8s ease-out forwards;
+}
